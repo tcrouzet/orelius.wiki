@@ -6,6 +6,7 @@
 - [Adapter un manuscrit](https://github.com/tcrouzet/orelius/wiki/Adapter)
 - [Relire, réviser et accepter](https://github.com/tcrouzet/orelius/wiki/Travailler)
 - [Contrôle avant publication](https://github.com/tcrouzet/orelius/wiki/Controle)
+- [Agir sur une sélection](https://github.com/tcrouzet/orelius/wiki/Selection)
 - [Peupler](https://github.com/tcrouzet/orelius/wiki/Peupler)
 - [Relier idées, scènes et passages](https://github.com/tcrouzet/orelius/wiki/Structure)
 - [Modifications à transmettre](https://github.com/tcrouzet/orelius/wiki/Modifications)

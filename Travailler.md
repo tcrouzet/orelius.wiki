@@ -48,3 +48,7 @@ L’acceptation retire le surlignage et conserve le résultat comme exemple posi
 ## 6. Passer à la suite
 
 Pour écrire un nouveau chapitre, utilisez **Envoyer** avec la scène ou l’action attendue. Le contexte peut reprendre la voix acceptée et les consignes actives. Après un changement important du projet, [Peupler](https://github.com/tcrouzet/orelius/wiki/Peupler) permet d’actualiser les fiches narratives ; il n’est pas nécessaire de le relancer après chaque correction.
+
+## Reprendre seulement un passage
+
+Sélectionnez le passage dans l’éditeur puis choisissez une action Orelius au clic droit : développer, condenser, reformuler, changer de point de vue ou proposer des variantes. Les limites exactes de la sélection protègent le reste du chapitre. Voir [le parcours sur une sélection](https://github.com/tcrouzet/orelius/wiki/Selection).

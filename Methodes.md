@@ -29,3 +29,7 @@ Pour une revue longue, `revoir_lots` découpe le texte en groupes de paragraphes
 4. Le prochain lot est retourné ; `suivant` permet de le consulter à nouveau.
 
 Les lots doivent être terminés dans l’ordre et les citations appartenir au lot. Une modification du manuscrit bloque la continuation jusqu’à une nouvelle ouverture ; l’ancienne revue est archivée. Cette revue produit des propositions, jamais une modification automatique du chapitre. L’avancement survit à une reprise de session ; son exécution complète dépend des appels du modèle.
+
+## Accès depuis l’éditeur
+
+Les actions de sélection sont accessibles au clic droit dans un chapitre et dans la palette de commandes. Développer, condenser et reformuler utilisent leurs méthodes dédiées. Le changement de point de vue utilise reformuler avec la cible demandée ; les variantes utilisent idees avec une demande de trois passages rédigés. Le [guide de sélection](https://github.com/tcrouzet/orelius/wiki/Selection) précise les protections et le parcours.
