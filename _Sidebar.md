@@ -1,11 +1,14 @@
 **Écrire avec Orelius**
 
-- [Accueil](https://github.com/tcrouzet/orelius/wiki/Home)
-- [Parcours pas à pas](https://github.com/tcrouzet/orelius/wiki/Travailler)
+- [Choisir son parcours](https://github.com/tcrouzet/orelius/wiki/Home)
+- [Démarrer un manuscrit](https://github.com/tcrouzet/orelius/wiki/Demarrer)
+- [Continuer un manuscrit](https://github.com/tcrouzet/orelius/wiki/Continuer)
+- [Adapter un manuscrit](https://github.com/tcrouzet/orelius/wiki/Adapter)
+- [Relire, réviser et accepter](https://github.com/tcrouzet/orelius/wiki/Travailler)
 - [Peupler](https://github.com/tcrouzet/orelius/wiki/Peupler)
 - [Modifications à transmettre](https://github.com/tcrouzet/orelius/wiki/Modifications)
 - [Ranger les documents](https://github.com/tcrouzet/orelius/wiki/Contexte)
-- [Chat et révision](https://github.com/tcrouzet/orelius/wiki/Utilisation)
+- [Chat et commandes](https://github.com/tcrouzet/orelius/wiki/Utilisation)
 - [Suivi](https://github.com/tcrouzet/orelius/wiki/Suivi)
 - [Méthodes](https://github.com/tcrouzet/orelius/wiki/Methodes)
 - [Fonctions et limites](https://github.com/tcrouzet/orelius/wiki/Fonctions)

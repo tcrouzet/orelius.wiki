@@ -74,4 +74,4 @@ Les modes des références sont `auto` (détection du nom et des alias), `always
 
 Les nouveaux dossiers sont créés lors de la préparation du projet, à l’ouverture du chat ou au choix du dossier de travail. [Peupler](https://github.com/tcrouzet/orelius/wiki/Peupler) demande au modèle de les remplir depuis les sources disponibles. Les fiches sont modifiables directement ; [la file des modifications](https://github.com/tcrouzet/orelius/wiki/Modifications) les signale à la demande suivante.
 
-Commencez par [le parcours de travail](https://github.com/tcrouzet/orelius/wiki/Travailler) avant de modifier la configuration avancée ci-dessus.
+Commencez par [votre parcours de travail](https://github.com/tcrouzet/orelius/wiki/Home) avant de modifier la configuration avancée ci-dessus.

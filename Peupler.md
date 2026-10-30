@@ -1,12 +1,18 @@
 # Peupler le projet
 
-[Accueil](https://github.com/tcrouzet/orelius/wiki/Home) · [Parcours complet](https://github.com/tcrouzet/orelius/wiki/Travailler)
+[Accueil](https://github.com/tcrouzet/orelius/wiki/Home) · [Choisir votre parcours](https://github.com/tcrouzet/orelius/wiki/Home)
 
 **Où ?** Bouton **Peupler** dans le chat, ou commande **Orelius : Peupler** dans la palette Obsidian.
 
 **Quand ?** Pour organiser les documents déjà disponibles, au début du projet ou après des changements importants. Aucun chapitre actif n’est nécessaire.
 
 **Coût ?** Une tâche du modèle sélectionné dans le chat. Elle utilise votre accès Codex. Un projet volumineux demande davantage de lecture ; vous pouvez l’arrêter.
+
+## Selon votre point de départ
+
+- **Démarrer** : enregistrez d’abord une idée dans Seeds, même courte. Aucun manuscrit existant n’est nécessaire. Peupler organise cette matière et indique ce qui reste à décider.
+- **Continuer** : placez les chapitres actuels dans Manuscript/Chapitres. Peupler en extrait les éléments utiles pour préparer la suite.
+- **Adapter** : placez le texte source dans Model/Chapitres et vos intentions de transformation dans Manuscript/Seeds. Peupler prépare les fiches de la nouvelle version ; Manuscript/Chapitres peut encore être vide.
 
 ## Ce que l’action remplit
 

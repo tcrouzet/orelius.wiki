@@ -1,6 +1,6 @@
 # Modifier une note et prévenir Codex
 
-[Accueil](https://github.com/tcrouzet/orelius/wiki/Home) · [Parcours complet](https://github.com/tcrouzet/orelius/wiki/Travailler)
+[Accueil](https://github.com/tcrouzet/orelius/wiki/Home) · [Choisir votre parcours](https://github.com/tcrouzet/orelius/wiki/Home)
 
 Vous pouvez modifier directement un chapitre, une scène prévue, un arc, une graine, une fiche de Bible ou une source Model. Au retour dans le chat et avant l’envoi, Orelius compare les fichiers à la dernière version transmise.
 

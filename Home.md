@@ -1,25 +1,28 @@
 # Écrire avec Orelius
 
-Orelius travaille dans votre coffre Obsidian. Vous gardez vos textes et vos décisions dans des notes ; Codex vous aide à organiser, rédiger et reprendre le roman.
+## Quel est votre point de départ ?
 
-## Commencer
+| Votre situation | Votre parcours |
+| --- | --- |
+| Vous avez une idée, quelques notes ou seulement l’envie de commencer. | [Démarrer un manuscrit](https://github.com/tcrouzet/orelius/wiki/Demarrer) |
+| Vous avez déjà des chapitres et voulez écrire la suite ou les retravailler. | [Continuer un manuscrit](https://github.com/tcrouzet/orelius/wiki/Continuer) |
+| Vous voulez transformer un texte existant ou reprendre une ancienne version selon une nouvelle direction. | [Adapter un manuscrit](https://github.com/tcrouzet/orelius/wiki/Adapter) |
 
-1. Dans **Réglages → Orelius**, choisissez le dossier du projet avec **Parcourir…** et vérifiez Codex.
-2. Déposez le texte actuel dans **Manuscript/Chapitres**, les anciennes versions dans **Model**, et vos consignes de voix dans **Bible/Style/Narration.md**. Les noms peuvent être personnalisés.
-3. Ouvrez le chat et cliquez sur **Peupler**. Orelius crée les dossiers nécessaires ; Codex complète les fiches narratives à partir de vos documents, sans réécrire les chapitres.
-4. Ouvrez un chapitre. Écrivez ce que vous voulez obtenir, puis utilisez **Envoyer** pour rédiger ou **Réviser** pour reprendre le chapitre.
-5. Corrigez le texte, annotez-le avec `(((...)))` ou formulez votre retour dans le chat. Cliquez sur **Réviser**, puis sur **Accepter** lorsque le résultat vous convient.
+Chaque parcours explique où placer vos matériaux, quand cliquer sur **Peupler**, quelle demande envoyer et où retrouver le résultat. Vous n’avez pas besoin d’un manuscrit existant pour utiliser Orelius.
 
-**Commencez par [le parcours pas à pas](https://github.com/tcrouzet/orelius/wiki/Travailler)** : il donne les fichiers à ouvrir, les demandes à formuler et les résultats à attendre.
+## Avant de suivre votre parcours
 
-## Guides pratiques
+Dans **Réglages → Orelius**, vérifiez Codex puis choisissez le dossier du projet avec **Parcourir…**. Les dossiers de travail sont créés automatiquement lors de la préparation du projet. Les réglages sont enregistrés à la volée.
 
-- [Peupler le projet](https://github.com/tcrouzet/orelius/wiki/Peupler) : organiser un manuscrit existant ou vos premières idées.
-- [Modifier une fiche et prévenir Codex](https://github.com/tcrouzet/orelius/wiki/Modifications) : ce qui est transmis avec votre prochaine demande.
-- [Où ranger chaque document](https://github.com/tcrouzet/orelius/wiki/Contexte) : arborescence et rôle des dossiers.
-- [Réviser, accepter et utiliser le chat](https://github.com/tcrouzet/orelius/wiki/Utilisation).
-- [Comprendre le suivi](https://github.com/tcrouzet/orelius/wiki/Suivi).
-- [Personnaliser les méthodes](https://github.com/tcrouzet/orelius/wiki/Methodes).
-- [Fonctions et limites actuelles](https://github.com/tcrouzet/orelius/wiki/Fonctions).
+Les guides utilisent les noms par défaut : `Manuscript` pour le texte en cours, `Model` pour un texte source à adapter, `Bible` pour les personnages et les règles d’écriture. Si vous les avez renommés, utilisez vos propres noms.
 
-Pour les développeurs : [fonctionnement interne](https://github.com/tcrouzet/orelius/wiki/Architecture) et [publication](https://github.com/tcrouzet/orelius/wiki/Developpement).
+## Pendant l’écriture
+
+- [Relire, réviser et accepter](https://github.com/tcrouzet/orelius/wiki/Travailler) : le cycle commun aux trois parcours.
+- [Peupler](https://github.com/tcrouzet/orelius/wiki/Peupler) : organiser les matériaux disponibles.
+- [Modifier une fiche et prévenir Codex](https://github.com/tcrouzet/orelius/wiki/Modifications).
+- [Où ranger chaque document](https://github.com/tcrouzet/orelius/wiki/Contexte).
+
+Pour approfondir : [chat et commandes](https://github.com/tcrouzet/orelius/wiki/Utilisation), [suivi](https://github.com/tcrouzet/orelius/wiki/Suivi), [méthodes](https://github.com/tcrouzet/orelius/wiki/Methodes) et [fonctions disponibles](https://github.com/tcrouzet/orelius/wiki/Fonctions).
+
+Pour les développeurs : [architecture](https://github.com/tcrouzet/orelius/wiki/Architecture) et [publication](https://github.com/tcrouzet/orelius/wiki/Developpement).

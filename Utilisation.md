@@ -4,7 +4,7 @@
 
 ## Utilisation
 
-Pour commencer avec un exemple concret, suivez [le parcours pas à pas](https://github.com/tcrouzet/orelius/wiki/Travailler). Le bouton [Peupler](https://github.com/tcrouzet/orelius/wiki/Peupler) organise vos sources ; [la file des modifications](https://github.com/tcrouzet/orelius/wiki/Modifications) signale vos retouches à Codex.
+Pour commencer avec un exemple concret, suivez [le parcours correspondant à votre projet](https://github.com/tcrouzet/orelius/wiki/Home). Le bouton [Peupler](https://github.com/tcrouzet/orelius/wiki/Peupler) organise vos sources ; [la file des modifications](https://github.com/tcrouzet/orelius/wiki/Modifications) signale vos retouches à Codex.
 
 Activez **Orelius** dans les modules complémentaires d’Obsidian. Ouvrez ensuite **Orelius : Ouvrir le chat** depuis la palette de commandes, ou cliquez sur l’icône de discussion du ruban.
 
