@@ -12,6 +12,7 @@
 - [Vue d’ensemble du roman](https://github.com/tcrouzet/orelius/wiki/Roman)
 - [Relier idées, scènes et passages](https://github.com/tcrouzet/orelius/wiki/Structure)
 - [Modifications à transmettre](https://github.com/tcrouzet/orelius/wiki/Modifications)
+- [Choisir le contexte d’une demande](https://github.com/tcrouzet/orelius/wiki/Choisir-le-contexte)
 - [Ranger les documents](https://github.com/tcrouzet/orelius/wiki/Contexte)
 - [Chat et commandes](https://github.com/tcrouzet/orelius/wiki/Utilisation)
 - [Suivi](https://github.com/tcrouzet/orelius/wiki/Suivi)

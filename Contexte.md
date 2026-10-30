@@ -1,5 +1,7 @@
 # Organisation et contexte
 
+Pour ajouter ou retirer une note avant un envoi, utilisez le bouton **Contexte** : [guide du choix par demande](https://github.com/tcrouzet/orelius/wiki/Choisir-le-contexte).
+
 [Accueil](https://github.com/tcrouzet/orelius/wiki/Home)
 
 Les noms ci-dessous sont les valeurs par défaut ; les réglages peuvent les remplacer.

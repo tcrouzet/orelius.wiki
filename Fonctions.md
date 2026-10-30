@@ -8,6 +8,7 @@
 - Modifier ces fiches et transmettre les changements avec leurs conséquences potentielles : liens vers les scènes et chapitres, mentions de personnages, règles partagées et références des états narratifs.
 - [Parcourir le roman par actes, chapitres et scènes](https://github.com/tcrouzet/orelius/wiki/Roman), choisir le point de vue et le statut, déplacer une scène dans le plan en conservant ses liens.
 - [Relier idées, plans, scènes, personnages et intrigues](https://github.com/tcrouzet/orelius/wiki/Structure) avec des identifiants persistants, des décisions de l’auteur et des citations du texte conservé.
+- [Choisir les notes d’une demande](https://github.com/tcrouzet/orelius/wiki/Choisir-le-contexte), voir pourquoi elles sont utilisées et limiter les fiches d’atelier aux sources pertinentes.
 - [Agir sur une sélection dans l’éditeur](https://github.com/tcrouzet/orelius/wiki/Selection) : développer, condenser, reformuler, changer de point de vue ou proposer trois variantes à comparer.
 - [Comparer deux versions](https://github.com/tcrouzet/orelius/wiki/Comparer), retenir certains changements et restaurer une archive depuis l’interface.
 - Choisir une direction, préparer une scène, rédiger puis réviser un chapitre.
