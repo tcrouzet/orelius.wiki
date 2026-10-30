@@ -29,6 +29,8 @@ L’intention peut concerner tout le chapitre, même si votre annotation n’app
 
 Pour repartir intégralement de zéro dans ce chapitre, utilisez **Recommencer** et précisez le résultat recherché. Les versions précédentes restent archivées.
 
+Avant l’enregistrement, un [contrôle séparé](https://github.com/tcrouzet/orelius/wiki/Controle) confronte le candidat à l’intention, aux faits et à la voix. Une seule reprise est possible après un refus. Vous lisez la version publiée ; les brouillons ne demandent pas votre intervention. Si le contrôle échoue encore, le chapitre reste en place et le panneau propose de relancer.
+
 ## 4. Lire les différences
 
 Les ajouts et remplacements apparaissent sur fond jaune dans l’éditeur ; les suppressions disposent de repères. Aucune balise n’est ajoutée au Markdown. Si le résultat ne convient pas, formulez ce qui reste faux puis recommencez le cycle de révision.

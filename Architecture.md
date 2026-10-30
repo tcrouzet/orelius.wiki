@@ -29,3 +29,9 @@ Modifications.md conserve les empreintes des versions transmises et les changeme
 ## Structure narrative persistante
 
 `story-structure.ts` conserve les identifiants des fiches et les décisions de l’auteur dans `Manuscript/Context/Structure.md`. `project-sources.ts` fournit le même inventaire aux changements, à l’atelier et à la structure. Les outils MCP `consulter_structure` et `relier_elements` exposent les liens typés et leurs empreintes ; ils ne peuvent pas retenir une fiche à la place de l’auteur. Les changements du registre passent par l’archivage et une file d’écriture par projet. Les liens enrichissent le contexte préparé et les conséquences des modifications. Voir [le parcours concret](https://github.com/tcrouzet/orelius/wiki/Structure).
+
+## Contrôle avant publication
+
+`PublicationReview` intercepte les écritures de chapitres après validation de la préparation et de la portée autorisée. `codex-review.ts` ouvre un processus Codex séparé, une session éphémère en lecture seule, sans MCP d’écriture, avec le modèle actif. Le contrôleur reçoit les sources figées et rend un verdict JSON cité. Une première réponse défavorable retourne les corrections au rédacteur ; une seconde empêche les nouvelles reprises dans cette demande. Une évaluation invalide ne donne jamais l’autorisation d’écrire. Les candidats et rapports passent par l’archivage dans Context, sans rejoindre les sources narratives.
+
+Le délai de l’outil MCP couvre le contrôle borné à trois minutes. Le bouton Arrêter et la déconnexion annulent aussi l’évaluation. Les [règles de protocole Codex](https://developers.openai.com/codex/app-server) et la [configuration MCP](https://developers.openai.com/codex/config-reference) servent de références pour cette intégration. Voir le [parcours d’écriture](https://github.com/tcrouzet/orelius/wiki/Controle).

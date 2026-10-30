@@ -8,13 +8,14 @@
 - Modifier ces fiches et transmettre les changements avec leurs conséquences potentielles : liens vers les scènes et chapitres, mentions de personnages, règles partagées et références des états narratifs.
 - [Relier idées, plans, scènes, personnages et intrigues](https://github.com/tcrouzet/orelius/wiki/Structure) avec des identifiants persistants, des décisions de l’auteur et des citations du texte conservé.
 - Demander des variantes, choisir une direction, préparer une scène, rédiger puis réviser un chapitre.
+- Contrôler automatiquement les candidats avant publication, avec une évaluation séparée et une seule reprise possible ; [fonctionnement et limites](https://github.com/tcrouzet/orelius/wiki/Controle).
 - Utiliser les corrections, annotations, réactions et acceptations comme consignes et exemples pour la suite.
 - Retrouver les versions dans les archives, la conversation dans Bible/Suivi et les sources exactes dans Context.
 - Actualiser l’état des chapitres et reprendre une revue découpée en lots.
 
 ## Ce que le code vérifie
 
-Les chemins autorisés, l’archivage, les modifications concurrentes, la lecture des pages de l’atelier avant peuplement, les index manquants, les empreintes et citations des états narratifs, l’ordre des lots, et la conservation de la file lorsqu’une tâche échoue ou s’interrompt.
+Les citations du contrôle de publication et les catégories de leurs sources, la limite de reprise, les chemins autorisés, l’archivage, les modifications concurrentes, la lecture des pages de l’atelier avant peuplement, les index manquants, les empreintes et citations des états narratifs, l’ordre des lots, et la conservation de la file lorsqu’une tâche échoue ou s’interrompt.
 
 ## Ce qui dépend du modèle
 
