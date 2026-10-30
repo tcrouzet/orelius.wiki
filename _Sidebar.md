@@ -7,6 +7,7 @@
 - [Relire, réviser et accepter](https://github.com/tcrouzet/orelius/wiki/Travailler)
 - [Contrôle avant publication](https://github.com/tcrouzet/orelius/wiki/Controle)
 - [Agir sur une sélection](https://github.com/tcrouzet/orelius/wiki/Selection)
+- [Comparer et restaurer](https://github.com/tcrouzet/orelius/wiki/Comparer)
 - [Peupler](https://github.com/tcrouzet/orelius/wiki/Peupler)
 - [Relier idées, scènes et passages](https://github.com/tcrouzet/orelius/wiki/Structure)
 - [Modifications à transmettre](https://github.com/tcrouzet/orelius/wiki/Modifications)

@@ -17,7 +17,7 @@ Le passage choisi est capturé à l’ouverture de l’action. Si le chapitre ch
 - **Condenser** : réduire le passage en conservant les faits et sa fonction. Exemple : « Supprime les répétitions, garde la réplique finale. »
 - **Reformuler** : reprendre la formulation selon votre demande. Exemple : « Plus oral et plus sec, sans expliquer le sous-entendu. »
 - **Changer de point de vue** : indiquer le personnage ou le regard souhaité, par exemple « Nadia, à la première personne ». Le changement reste local ; il ne modifie pas les consignes générales de la Bible.
-- **Proposer des variantes** : demander trois versions du passage dans la réponse finale du chat. Aucun remplacement automatique du manuscrit. Vous pouvez copier la proposition choisie dans votre texte ou demander une nouvelle reformulation en précisant ce que vous retenez.
+- **Proposer des variantes** : demander trois versions du passage, conservées pour [comparaison et choix](https://github.com/tcrouzet/orelius/wiki/Comparer). Cliquez ensuite sur **Comparer** dans le chat pour retenir une version ou certains changements. Aucun remplacement automatique du manuscrit.
 
 Les précisions sont facultatives, sauf la cible du changement de point de vue. Votre brouillon déjà saisi dans le chat est conservé ; la fenêtre de l’action possède ses propres précisions.
 

@@ -7,8 +7,9 @@
 - Organiser vos matériaux avec **Peupler** : graines d’histoire, synopsis, scènes, arcs, intrigues, variantes et vérifications dans des dossiers Markdown visibles.
 - Modifier ces fiches et transmettre les changements avec leurs conséquences potentielles : liens vers les scènes et chapitres, mentions de personnages, règles partagées et références des états narratifs.
 - [Relier idées, plans, scènes, personnages et intrigues](https://github.com/tcrouzet/orelius/wiki/Structure) avec des identifiants persistants, des décisions de l’auteur et des citations du texte conservé.
-- [Agir sur une sélection dans l’éditeur](https://github.com/tcrouzet/orelius/wiki/Selection) : développer, condenser, reformuler, changer de point de vue ou proposer trois variantes dans le chat.
-- Demander des variantes, choisir une direction, préparer une scène, rédiger puis réviser un chapitre.
+- [Agir sur une sélection dans l’éditeur](https://github.com/tcrouzet/orelius/wiki/Selection) : développer, condenser, reformuler, changer de point de vue ou proposer trois variantes à comparer.
+- [Comparer deux versions](https://github.com/tcrouzet/orelius/wiki/Comparer), retenir certains changements et restaurer une archive depuis l’interface.
+- Choisir une direction, préparer une scène, rédiger puis réviser un chapitre.
 - Contrôler automatiquement les candidats avant publication, avec une évaluation séparée et une seule reprise possible ; [fonctionnement et limites](https://github.com/tcrouzet/orelius/wiki/Controle).
 - Utiliser les corrections, annotations, réactions et acceptations comme consignes et exemples pour la suite.
 - Retrouver les versions dans les archives, la conversation dans Bible/Suivi et les sources exactes dans Context.
@@ -26,6 +27,6 @@ Une fiche peut être complète en apparence et fausse sur le fond. Vos correctio
 
 ## Ce qui n’est pas encore disponible
 
-Un tableau visuel de scènes avec déplacement automatique, une comparaison côte à côte des variantes avec insertion par clic, un contrôle sémantique indépendant et exhaustif du roman, et une synchronisation d’univers entre plusieurs projets. Les variantes se choisissent actuellement dans les notes ou par une demande dans le chat.
+Un tableau visuel de scènes avec déplacement automatique, un contrôle sémantique indépendant et exhaustif du roman, et une synchronisation d’univers entre plusieurs projets.
 
 Les instructions et les retours mémorisés ne réentraînent pas le modèle. Le [parcours de travail](https://github.com/tcrouzet/orelius/wiki/Travailler) décrit les actions réellement disponibles.
