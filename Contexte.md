@@ -4,7 +4,26 @@
 
 Les noms ci-dessous sont les valeurs par défaut ; les réglages peuvent les remplacer.
 
-- `Manuscript/Chapitres/` : texte conservé. `Plan`, `Resume`, `Personnages` complètent le manuscrit.
+`Chapitres`, `Plan`, `Resume`, `Personnages` et `Context` sont des dossiers frères, directement dans le manuscrit. `Plan` et `Resume` ne se trouvent jamais sous `Chapitres`.
+
+```text
+Manuscript/
+├── Chapitres/       Texte conservé
+├── Plan/           Intentions et déroulement prévus
+├── Resume/         Notes de résumé
+├── Personnages/    Notes liées au manuscrit
+└── Context/        Sources, préparations et analyses du plugin
+
+Model/
+├── Chapitres/
+├── Plan/
+├── Resume/
+└── Personnages/
+```
+
+Si vous avez choisi `Manuscrit` dans les réglages, cette même structure se trouve sous `Manuscrit/`. Les noms de sous-dossiers restent ceux affichés ci-dessus. `Resume/` ne doit pas être confondu avec `Context/<chapitre>/etat.md`, où le plugin enregistre son analyse liée à une version précise du texte.
+
+- `Manuscript/Chapitres/` : texte conservé.
 - `Model/` : même structure, texte à adapter ou version antérieure. Une source d’inspiration ne constitue pas un événement du roman.
 - `Bible/Style/Narration.md` : voix et mode narratif ; les autres notes de Style apportent règles et exemples.
 - `Bible/Personnages/` : fiches des personnages.
@@ -43,3 +62,7 @@ Les modes des références sont `auto` (détection du nom et des alias), `always
 `referenceBudget` limite en caractères les références ajoutées au dossier. Les références optionnelles écartées sont listées dans les sources. Une référence obligatoire trop grande provoque une erreur. `maxCharacters` limite le dossier complet et provoque une erreur plutôt qu’une troncature silencieuse. Ce ne sont pas des budgets de tokens. Les règles déjà présentes dans les sources restent soumises au budget global.
 
 `role` distingue `knowledge`, `style` et `example`. Le contexte conserve cette différence. `plan`, `model`, `act`, `include` et les références explicites des chapitres permettent d’organiser les sources. Vérifiez toujours `sources.md` pour voir ce qui a réellement été transmis.
+
+## Conception du roman
+
+Cette arborescence ne constitue pas encore un atelier complet de conception. Les graines d’histoire (« seeds »), variantes, arcs et amorces narratives ne disposent pas de leur propre cycle de suivi. Voir [Fonctions présentes et manquantes](https://github.com/tcrouzet/orelius/wiki/Fonctions) pour distinguer les mécanismes utilisables des fonctionnalités restant à construire.

@@ -8,3 +8,5 @@
 - [Prompts et méthodes](https://github.com/tcrouzet/orelius/wiki/Methodes)
 - [Architecture et limites](https://github.com/tcrouzet/orelius/wiki/Architecture)
 - [Développement et publication](https://github.com/tcrouzet/orelius/wiki/Developpement)
+
+- [Fonctions présentes et manquantes](https://github.com/tcrouzet/orelius/wiki/Fonctions) : graines d’histoire, scènes, arcs et limites actuelles.

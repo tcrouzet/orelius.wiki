@@ -15,3 +15,5 @@ Orelius relie un projet Obsidian à une session Codex. Le manuscrit conservé fa
 Choisissez le dossier de travail dans les réglages. Écrivez vos intentions dans le chat ; pour reprendre le chapitre ouvert, utilisez **Réviser**. Corrigez le texte directement ou ajoutez des commentaires `(((...)))`. **Accepter** conserve la version comme exemple positif ; votre message accompagne cette acceptation.
 
 Après une écriture, une passe supplémentaire peut actualiser les états narratifs. Elle consomme un tour du modèle et garde l’indicateur d’activité actif. Elle n’ajoute pas de messages techniques au journal de conversation. Les détails restent consultables dans `Manuscript/Context/`.
+
+- [Fonctions présentes et manquantes](https://github.com/tcrouzet/orelius/wiki/Fonctions) : graines d’histoire, scènes, arcs et limites actuelles.
