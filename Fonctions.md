@@ -5,7 +5,7 @@
 ## Ce que vous pouvez faire
 
 - Organiser vos matériaux avec **Peupler** : graines d’histoire, synopsis, scènes, arcs, intrigues, variantes et vérifications dans des dossiers Markdown visibles.
-- Modifier ces fiches et transmettre automatiquement la liste des changements avec la demande suivante.
+- Modifier ces fiches et transmettre les changements avec leurs conséquences potentielles : liens vers les scènes et chapitres, mentions de personnages, règles partagées et références des états narratifs.
 - Demander des variantes, choisir une direction, préparer une scène, rédiger puis réviser un chapitre.
 - Utiliser les corrections, annotations, réactions et acceptations comme consignes et exemples pour la suite.
 - Retrouver les versions dans les archives, la conversation dans Bible/Suivi et les sources exactes dans Context.

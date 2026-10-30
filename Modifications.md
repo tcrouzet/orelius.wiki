@@ -10,9 +10,20 @@ Un bouton **N fichier(s) à signaler au prochain envoi** apparaît dans le chat 
 
 Cette note est un registre entretenu par le plugin. Corrigez les documents sources, pas ses empreintes techniques. Le premier contrôle d’un ancien projet peut lister beaucoup de fichiers : ils n’ont pas encore de version de référence transmise.
 
+## Comprendre les conséquences
+
+Le même relevé indique maintenant les scènes, fiches et chapitres potentiellement concernés par une modification. Exemple : vous modifiez `Manuscript/Arcs/Jonas.md` ; la fiche `Manuscript/Scenes/cuisine.md` relie cet arc au chapitre `002.md`. Le relevé présente cette chaîne, avec les chemins et les extraits qui justifient le rapprochement.
+
+- **Lien explicite** : lien entre notes, correspondance définie dans la configuration, ou référence conservée dans un état narratif lié au texte actuel.
+- **À vérifier** : le chapitre mentionne le personnage, utilise le chapitre modifié comme raccord précédent, ou une règle partagée de narration a changé. Cela indique où regarder, pas une erreur certaine.
+
+Les liens Markdown, les liens Obsidian et les chemins du projet cités dans les fiches sont reconnus. Un titre court ambigu entre plusieurs notes n’est pas choisi arbitrairement. Les index ne servent pas à propager une modification locale à tout le roman. Les extractions périmées ne servent pas de preuve. L’analyse utilise les liens encore présents et les états valides ; elle ne reconstitue pas un lien supprimé de tous les documents à partir des archives.
+
+Pour rendre le suivi précis, reliez les fiches de scènes à leur chapitre, leurs arcs et leurs intrigues. Peupler reçoit cette consigne. Si le relevé indique « Aucun lien identifié », Codex doit néanmoins examiner votre demande : le plugin ne peut pas déduire toutes les conséquences du sens du texte.
+
 ## Ce que reçoit Codex
 
-Votre prochain message ou votre prochaine révision est accompagné de la liste des fichiers changés et de la consigne de relire leur version actuelle avant de s’appuyer dessus. Le chat et Conversation continuent d’afficher votre demande, sans ajouter la liste technique au texte de votre message.
+Votre prochain message ou votre prochaine révision est accompagné de la liste des fichiers changés, des conséquences potentielles documentées et de la consigne de relire leur version actuelle avant de s’appuyer dessus. Le chat et Conversation continuent d’afficher votre demande, sans ajouter la liste technique au texte de votre message.
 
 Les fiches d’atelier sont aussi incluses dans le dossier du chapitre. Modifier une motivation dans Arcs peut donc changer la préparation de la scène, sans vous obliger à recopier cette motivation à chaque demande.
 
