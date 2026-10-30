@@ -25,3 +25,7 @@ Protocole : [documentation officielle OpenAI App Server](https://learn.chatgpt.c
 Le module workshop.ts lit les notes de projet, prépare l’inventaire paginé de Peupler et vérifie sa fraîcheur avant chaque écriture. La session limite les destinations de Peupler aux fiches d’atelier et aux notes Plan, Resume, Personnages. Les chapitres restent hors de cette autorisation.
 
 Modifications.md conserve les empreintes des versions transmises et les changements en attente. Le message envoyé reçoit un complément technique, retiré de l’affichage de la conversation. Les changements ne sont acquittés qu’à la fin réussie de la tâche ; les versions générées sont enregistrées séparément. Une correction postérieure à la capture reste détectable.
+
+## Structure narrative persistante
+
+`story-structure.ts` conserve les identifiants des fiches et les décisions de l’auteur dans `Manuscript/Context/Structure.md`. `project-sources.ts` fournit le même inventaire aux changements, à l’atelier et à la structure. Les outils MCP `consulter_structure` et `relier_elements` exposent les liens typés et leurs empreintes ; ils ne peuvent pas retenir une fiche à la place de l’auteur. Les changements du registre passent par l’archivage et une file d’écriture par projet. Les liens enrichissent le contexte préparé et les conséquences des modifications. Voir [le parcours concret](https://github.com/tcrouzet/orelius/wiki/Structure).

@@ -6,6 +6,7 @@
 
 - Organiser vos matériaux avec **Peupler** : graines d’histoire, synopsis, scènes, arcs, intrigues, variantes et vérifications dans des dossiers Markdown visibles.
 - Modifier ces fiches et transmettre les changements avec leurs conséquences potentielles : liens vers les scènes et chapitres, mentions de personnages, règles partagées et références des états narratifs.
+- [Relier idées, plans, scènes, personnages et intrigues](https://github.com/tcrouzet/orelius/wiki/Structure) avec des identifiants persistants, des décisions de l’auteur et des citations du texte conservé.
 - Demander des variantes, choisir une direction, préparer une scène, rédiger puis réviser un chapitre.
 - Utiliser les corrections, annotations, réactions et acceptations comme consignes et exemples pour la suite.
 - Retrouver les versions dans les archives, la conversation dans Bible/Suivi et les sources exactes dans Context.
@@ -17,7 +18,7 @@ Les chemins autorisés, l’archivage, les modifications concurrentes, la lectur
 
 ## Ce qui dépend du modèle
 
-La qualité du synopsis, l’identification des scènes, l’interprétation des motivations, les liens entre indices et résolutions, la fidélité de la voix et la pertinence des révisions. Les statuts et relations des fiches sont du Markdown interprété par le modèle, pas un graphe narratif intégralement validé par le plugin.
+La qualité du synopsis, l’identification des scènes, l’interprétation des motivations, les liens entre indices et résolutions, la fidélité de la voix et la pertinence des révisions. Le plugin contrôle les identités, les décisions enregistrées et les liens typés ; leur pertinence narrative reste une interprétation du modèle. Une citation exacte prouve la présence du passage, pas la réalisation littéraire de l’intention.
 
 Une fiche peut être complète en apparence et fausse sur le fond. Vos corrections priment. Les index présents ne prouvent pas que le modèle a recensé tous les problèmes ni que le roman fonctionne.
 

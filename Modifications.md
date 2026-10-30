@@ -38,3 +38,5 @@ Le registre survit au redémarrage et chaque projet possède le sien. Aucune gé
 ## Périmètre
 
 Sont suivies les notes Markdown de Manuscript, Model et Bible, notamment les fiches d’atelier, Connaissances.md, la configuration du contexte et ses prompts personnalisés. Les archives, le journal Conversation, les relevés automatiques et les traces générées dans Context sont exclus pour ne pas produire une file qui se remplit avec ses propres écritures. Les liens symboliques et les fichiers cachés ne servent pas de sources.
+
+Les [liens structurés](https://github.com/tcrouzet/orelius/wiki/Structure) conservent aussi les identités après les renommages reconnus et les dépendances de fiches absentes ou écartées. Une chaîne devenue périmée reste utile pour signaler une conséquence à vérifier ; elle ne devient pas pour autant un fait actuel du roman. Les décisions enregistrées et les liens sont transmis avec les changements du registre.

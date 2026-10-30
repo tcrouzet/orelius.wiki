@@ -39,3 +39,7 @@ Les documents sont lus par pages. L’écriture est refusée tant que toutes les
 ## Reprendre une tâche
 
 Cliquez sur **Arrêter** pour interrompre. Les fiches déjà écrites restent enregistrées et archivées. Une nouvelle exécution lit ces fiches avec les sources actuelles et doit les compléter sans dupliquer les entrées ni effacer les décisions de l’auteur. Ne relancez pas Peupler pour chaque petite retouche : la file des modifications couvre ce besoin.
+
+## Relier les résultats
+
+Peupler peut créer des fiches distinctes et enregistrer leurs liens : graine vers plan, plan vers scènes, personnages et intrigues vers scènes, scènes vers passages du manuscrit. Ouvrez une fiche pour la retenir ou l’écarter avec **Cette fiche** dans le chat. Le [guide des liens et décisions](https://github.com/tcrouzet/orelius/wiki/Structure) explique ce qui est vérifié et comment retrouver une idée dans le texte écrit.
