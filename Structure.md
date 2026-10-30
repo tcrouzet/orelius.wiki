@@ -2,6 +2,8 @@
 
 [Accueil](https://github.com/tcrouzet/orelius/wiki/Home) · [Peupler](https://github.com/tcrouzet/orelius/wiki/Peupler) · [Modifications](https://github.com/tcrouzet/orelius/wiki/Modifications)
 
+La [vue d’ensemble du roman](https://github.com/tcrouzet/orelius/wiki/Roman) permet de parcourir les actes, chapitres et scènes, de changer leur emplacement prévu et de consulter ces liens.
+
 ## Choisir une idée et la suivre
 
 1. Déposez une idée dans une fiche de `Manuscript/Seeds`, par exemple `Le témoin ment.md`. Une fiche contient une idée distincte ; `index.md` sert de sommaire.

@@ -9,6 +9,7 @@
 - [Agir sur une sélection](https://github.com/tcrouzet/orelius/wiki/Selection)
 - [Comparer et restaurer](https://github.com/tcrouzet/orelius/wiki/Comparer)
 - [Peupler](https://github.com/tcrouzet/orelius/wiki/Peupler)
+- [Vue d’ensemble du roman](https://github.com/tcrouzet/orelius/wiki/Roman)
 - [Relier idées, scènes et passages](https://github.com/tcrouzet/orelius/wiki/Structure)
 - [Modifications à transmettre](https://github.com/tcrouzet/orelius/wiki/Modifications)
 - [Ranger les documents](https://github.com/tcrouzet/orelius/wiki/Contexte)

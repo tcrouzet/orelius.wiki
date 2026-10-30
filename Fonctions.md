@@ -6,6 +6,7 @@
 
 - Organiser vos matériaux avec **Peupler** : graines d’histoire, synopsis, scènes, arcs, intrigues, variantes et vérifications dans des dossiers Markdown visibles.
 - Modifier ces fiches et transmettre les changements avec leurs conséquences potentielles : liens vers les scènes et chapitres, mentions de personnages, règles partagées et références des états narratifs.
+- [Parcourir le roman par actes, chapitres et scènes](https://github.com/tcrouzet/orelius/wiki/Roman), choisir le point de vue et le statut, déplacer une scène dans le plan en conservant ses liens.
 - [Relier idées, plans, scènes, personnages et intrigues](https://github.com/tcrouzet/orelius/wiki/Structure) avec des identifiants persistants, des décisions de l’auteur et des citations du texte conservé.
 - [Agir sur une sélection dans l’éditeur](https://github.com/tcrouzet/orelius/wiki/Selection) : développer, condenser, reformuler, changer de point de vue ou proposer trois variantes à comparer.
 - [Comparer deux versions](https://github.com/tcrouzet/orelius/wiki/Comparer), retenir certains changements et restaurer une archive depuis l’interface.
@@ -27,6 +28,6 @@ Une fiche peut être complète en apparence et fausse sur le fond. Vos correctio
 
 ## Ce qui n’est pas encore disponible
 
-Un tableau visuel de scènes avec déplacement automatique, un contrôle sémantique indépendant et exhaustif du roman, et une synchronisation d’univers entre plusieurs projets.
+Le déplacement automatique des paragraphes déjà écrits lors d’un changement du plan, un contrôle sémantique indépendant et exhaustif du roman, et une synchronisation d’univers entre plusieurs projets.
 
 Les instructions et les retours mémorisés ne réentraînent pas le modèle. Le [parcours de travail](https://github.com/tcrouzet/orelius/wiki/Travailler) décrit les actions réellement disponibles.
