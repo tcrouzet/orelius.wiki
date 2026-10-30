@@ -12,6 +12,13 @@ Manuscript/
 ├── Plan/           Intentions et déroulement prévus
 ├── Resume/         Notes de résumé
 ├── Personnages/    Notes liées au manuscrit
+├── Seeds/          Idées initiales et choix
+├── Synopsis/       Déroulement global
+├── Scenes/         Objectifs, actions et conséquences
+├── Arcs/           Évolution des personnages
+├── Intrigues/      Fils narratifs, indices et résolutions
+├── Variantes/      Pistes alternatives
+├── Verification/   Écarts et questions à résoudre
 └── Context/        Sources, préparations et analyses du plugin
 
 Model/
@@ -65,4 +72,6 @@ Les modes des références sont `auto` (détection du nom et des alias), `always
 
 ## Conception du roman
 
-Cette arborescence ne constitue pas encore un atelier complet de conception. Les graines d’histoire (« seeds »), variantes, arcs et amorces narratives ne disposent pas de leur propre cycle de suivi. Voir [Fonctions présentes et manquantes](https://github.com/tcrouzet/orelius/wiki/Fonctions) pour distinguer les mécanismes utilisables des fonctionnalités restant à construire.
+Les nouveaux dossiers sont créés lors de la préparation du projet, à l’ouverture du chat ou au choix du dossier de travail. [Peupler](https://github.com/tcrouzet/orelius/wiki/Peupler) demande au modèle de les remplir depuis les sources disponibles. Les fiches sont modifiables directement ; [la file des modifications](https://github.com/tcrouzet/orelius/wiki/Modifications) les signale à la demande suivante.
+
+Commencez par [le parcours de travail](https://github.com/tcrouzet/orelius/wiki/Travailler) avant de modifier la configuration avancée ci-dessus.

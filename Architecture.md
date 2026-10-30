@@ -19,3 +19,9 @@ Les retours et acceptations alimentent les prochaines consignes ; ils ne réentr
 L’analyse sémantique des contradictions et l’évaluation littéraire indépendante ne sont pas automatisées par un contrôleur séparé. Le modèle doit comprendre les sources et vos retours. Les archives, citations et états visibles permettent de vérifier sur quelles données il s’appuie et de corriger une mauvaise interprétation.
 
 Protocole : [documentation officielle OpenAI App Server](https://learn.chatgpt.com/docs/app-server). Les sessions persistantes utilisent l’historique paginé. Les scénarios sans génération simulent les tours et leur historique ; les échanges MCP restent testés avec Codex local.
+
+## Atelier et file de modifications
+
+Le module workshop.ts lit les notes de projet, prépare l’inventaire paginé de Peupler et vérifie sa fraîcheur avant chaque écriture. La session limite les destinations de Peupler aux fiches d’atelier et aux notes Plan, Resume, Personnages. Les chapitres restent hors de cette autorisation.
+
+Modifications.md conserve les empreintes des versions transmises et les changements en attente. Le message envoyé reçoit un complément technique, retiré de l’affichage de la conversation. Les changements ne sont acquittés qu’à la fin réussie de la tâche ; les versions générées sont enregistrées séparément. Une correction postérieure à la capture reste détectable.

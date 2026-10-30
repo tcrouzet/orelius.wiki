@@ -4,6 +4,8 @@
 
 ## Utilisation
 
+Pour commencer avec un exemple concret, suivez [le parcours pas à pas](https://github.com/tcrouzet/orelius/wiki/Travailler). Le bouton [Peupler](https://github.com/tcrouzet/orelius/wiki/Peupler) organise vos sources ; [la file des modifications](https://github.com/tcrouzet/orelius/wiki/Modifications) signale vos retouches à Codex.
+
 Activez **Orelius** dans les modules complémentaires d’Obsidian. Ouvrez ensuite **Orelius : Ouvrir le chat** depuis la palette de commandes, ou cliquez sur l’icône de discussion du ruban.
 
 Dans **Réglages → Orelius**, l’installation de Codex est détectée automatiquement. Si elle n’est pas trouvée, utilisez **Rechercher Codex** ; un champ de chemin manuel apparaît si cette recherche échoue. **Tester Codex**, juste sous l’installation, vérifie l’exécutable et son authentification indépendamment du dossier de travail. Codex utilise son authentification existante ; si nécessaire, lancez `codex login` dans le terminal.
